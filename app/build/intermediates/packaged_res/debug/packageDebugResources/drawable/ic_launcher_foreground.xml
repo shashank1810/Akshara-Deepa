@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108"
+    android:tint="#FFFFFF">
+    <!-- Lamp/Deepa icon representing "Akshara-Deepa" (lamp of learning) -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M54,28
+            C54,28 48,42 48,50
+            C48,53.31 50.69,56 54,56
+            C57.31,56 60,53.31 60,50
+            C60,42 54,28 54,28Z"/>
+    <!-- Flame -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M54,30
+            C54,30 51,38 51,42
+            C51,43.66 52.34,45 54,45
+            C55.66,45 57,43.66 57,42
+            C57,38 54,30 54,30Z"/>
+    <!-- Base -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M46,56 L62,56 L60,60 L48,60 Z"/>
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M44,60 L64,60 L64,64 L44,64 Z"/>
+    <!-- Book base -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M40,64 L68,64 L68,68 C68,70 66,72 64,72 L44,72 C42,72 40,70 40,68 Z"/>
+    <!-- Text: A letter suggesting "Akshara" -->
+    <path
+        android:fillColor="#6C63FF"
+        android:pathData="M50,76 L54,68 L58,76 L56,76 L55,74 L53,74 L52,76 Z M53.5,72 L54.5,72 L54,70.5 Z"/>
+</vector>

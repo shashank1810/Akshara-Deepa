@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Akshara-Deepa Tutor</string>
+    <string name="syllabus_tab">Syllabus</string>
+    <string name="quiz_tab">Quiz</string>
+    <string name="analytics_tab">Analytics</string>
+</resources>
